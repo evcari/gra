@@ -1,0 +1,175 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pride &amp; Prejudice | Evelyn Moreno, 2026</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e8e1d5;
+    font-family: Georgia, serif;
+}
+
+/* WRAPPER */
+
+.wrapper {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: #3e4938;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #f6f2ea;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #f6f2ea;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+
+.hero {
+    background-image: url("images/background.gif");
+    background-size: cover;
+    background-position: center;
+    min-height: 750px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f6f2ea;
+}
+
+.hero-content {
+    background-color: rgba(40, 44, 34, 0.25);
+    padding: 40px;
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 75px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.hero p {
+    font-style: italic;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #3e4938;
+    color: #f6f2ea;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+            PRIDE &amp; PREJUDICE
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="cast.html">Cast</a>
+            <a href="trailer.html">Trailer</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Pride &amp; Prejudice</h1>
+
+            <p>2005 · A timeless love story</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Pride &amp; Prejudice (2005)</p>
+
+        <p>Website created for educational purposes.</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
